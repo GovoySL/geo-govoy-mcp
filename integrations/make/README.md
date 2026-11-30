@@ -15,7 +15,7 @@ Google Sheets (Search Rows, filas sin lat) → Text aggregator (un lote JSON) �
    Pestaña **`Dudosas`** con las mismas cabeceras.
 2. En Make: **Create a new scenario → ⋯ → Import Blueprint** y elige el fichero.
 3. En los 3 módulos de Google Sheets, elige tu conexión y tu hoja.
-4. En **Geo Govoy · geocode**, cambia `PEGA_AQUI_TU_CLAVE` por tu clave (pídela en admin@govoy.es).
+4. En **Geo Govoy · geocode**, cambia `PEGA_AQUI_TU_CLAVE` por tu clave (alta en https://geo.govoy.es/alta, sin tarjeta).
    Mejor aún: cámbialo por un módulo **HTTP › Make an API Key Auth request** con una clave guardada en
    *Keys* (cabecera `X-API-Key`), y no compartas el escenario con la clave dentro.
 5. **Run once**. Procesa hasta 1.000 filas con `lat` vacía por ejecución (1 operación HTTP por lote).
@@ -36,7 +36,7 @@ Google Sheets (Search Rows) → HTTP (Make a request) → Google Sheets (Update 
 ```
 
 ## Antes de empezar
-- Una clave de Geo Govoy (pídela en admin@govoy.es). No la pegues en módulos compartidos: guárdala en
+- Una clave de Geo Govoy (alta gratis y sin tarjeta en https://geo.govoy.es/alta). No la pegues en módulos compartidos: guárdala en
   **Make → Keys** o en una variable de organización/equipo si tu plan lo permite.
 - Una hoja con columnas: `id` | `direccion` | `lat` | `lon` | `estado` | `direccion_normalizada`.
 

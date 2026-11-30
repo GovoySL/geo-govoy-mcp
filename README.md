@@ -59,8 +59,9 @@ results fit in the model's context. For large volumes, use the [REST API](https:
 
 ### Get a key
 
-Write to **admin@govoy.es** (subject: "Clave de la API de GOVOY") from your company address. Self-service sign-up
-at [geo.govoy.es](https://geo.govoy.es) is coming soon. There is a free monthly allowance; paid plans start at
+Sign up at [geo.govoy.es/alta](https://geo.govoy.es/alta): confirm your email and get your key right away.
+**Free plan: 30,000 addresses a month, no card required** (plus 2,500 matrix transactions, 5,000 routes with DGT
+incidents and 2,500 weather queries). If you run out, the API returns 402 and stops: no charges. Paid plans start at
 29 €/month. See [pricing](https://govoy.es/geo/precios/).
 
 Treat the key like a password: never put it in a URL, in published code or in a web page that runs in the browser.
@@ -209,9 +210,10 @@ grandes, la [API REST](https://geo.govoy.es).
 
 ### Pedir una clave
 
-Escribe a **admin@govoy.es** (asunto: «Clave de la API de GOVOY») desde el correo de tu empresa. El alta en
-autoservicio en [geo.govoy.es](https://geo.govoy.es) llega en breve. Hay un plan gratis cada mes; los planes de
-pago empiezan en 29 €/mes. Consulta los [precios](https://govoy.es/geo/precios/).
+Date de alta en [geo.govoy.es/alta](https://geo.govoy.es/alta): confirmas el correo y te llega la clave al momento.
+**Plan Gratis: 30.000 direcciones al mes gratis, sin tarjeta** (y 2.500 transacciones de matriz, 5.000 rutas con DGT y
+2.500 consultas de tiempo). Si se acaba, la API responde 402 y se para: sin cargos. Los planes de pago empiezan en
+29 €/mes. Consulta los [precios](https://govoy.es/geo/precios/).
 
 Guarda la clave como una contraseña: nunca en una URL, en código publicado ni en una web que se ejecute en el
 navegador.

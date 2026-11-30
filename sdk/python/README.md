@@ -18,7 +18,7 @@ Python 3.9 o superior. Sin dependencias salvo `certifi` (certificados TLS).
 
 ### Clave
 
-Pide tu clave en **admin@govoy.es** (hay franquicia gratis cada mes) y guárdala en una variable de entorno:
+Date de alta en **https://geo.govoy.es/alta** (plan Gratis: 30.000 direcciones al mes, sin tarjeta) y guárdala en una variable de entorno:
 
 ```bash
 export GEO_GOVOY_API_KEY="tu_clave"        # PowerShell: $env:GEO_GOVOY_API_KEY="tu_clave"
@@ -116,7 +116,7 @@ Python 3.9+. Only dependency: `certifi`.
 
 ### Key
 
-Ask for a key at **admin@govoy.es** (free monthly allowance) and set `GEO_GOVOY_API_KEY`. Never hard-code it.
+Sign up at **https://geo.govoy.es/alta** (free plan: 30,000 addresses a month, no card required) and set `GEO_GOVOY_API_KEY`. Never hard-code it.
 
 ### Usage
 

@@ -27,7 +27,7 @@ Pestaña **`Dudosas`** con las mismas cabeceras.
 1. En n8n: **Workflows → Import from File** y elige `geocodificar-google-sheets.json` (o pega el JSON en el lienzo).
 2. En los 3 nodos de Google Sheets, pega la URL de tu hoja y elige tu credencial de Google.
 3. En **Geo Govoy · geocode**, crea una credencial **Header Auth**: *Name* `X-API-Key`, *Value* tu clave
-   (pídela en admin@govoy.es; hay franquicia gratis cada mes). Nunca la pegues en un nodo Code ni en el JSON.
+   (alta en https://geo.govoy.es/alta; plan Gratis sin tarjeta: 30.000 direcciones al mes). Nunca la pegues en un nodo Code ni en el JSON.
 4. **Execute workflow**.
 
 ### Qué escribe

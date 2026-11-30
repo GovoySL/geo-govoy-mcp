@@ -9,7 +9,7 @@ y del entorno «Geo Govoy» a tu espacio).
   `GEO_API_KEY` vacía.
 
 Importa los dos archivos (**Import** en Postman), elige el entorno «Geo Govoy», pon tu clave en `GEO_API_KEY`
-(pídela en admin@govoy.es) y lanza cualquier petición. La clave va en la cabecera `X-API-Key`, configurada en la
+(alta gratis y sin tarjeta en https://geo.govoy.es/alta) y lanza cualquier petición. La clave va en la cabecera `X-API-Key`, configurada en la
 autorización de la colección.
 
 También puedes generar la colección desde el OpenAPI: **Import → `https://geo.govoy.es/openapi.json`**.

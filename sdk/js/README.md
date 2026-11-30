@@ -18,7 +18,7 @@ npm install geo-govoy
 
 ### Clave
 
-Pide tu clave en **admin@govoy.es** (hay franquicia gratis cada mes) y guárdala en `GEO_GOVOY_API_KEY`.
+Date de alta en **https://geo.govoy.es/alta** (plan Gratis: 30.000 direcciones al mes, sin tarjeta) y guárdala en `GEO_GOVOY_API_KEY`.
 Úsala solo en el servidor: nunca en código que se ejecute en el navegador ni en un repositorio.
 
 ### Ejemplos
@@ -101,7 +101,7 @@ npm install geo-govoy
 
 ```ts
 import { GeoGovoy } from "geo-govoy";
-const geo = new GeoGovoy(); // reads GEO_GOVOY_API_KEY (ask at admin@govoy.es)
+const geo = new GeoGovoy(); // reads GEO_GOVOY_API_KEY (sign up at geo.govoy.es/alta)
 
 await geo.geocode(["Calle de Alcalá 50, 28014 Madrid"]);            // auto-batches in chunks of 1,000
 await geo.reverseGeocode([[40.4193, -3.6916]]);

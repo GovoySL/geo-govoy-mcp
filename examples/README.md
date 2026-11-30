@@ -16,8 +16,8 @@ Más:
 - Referencia completa: [geo.govoy.es/docs](https://geo.govoy.es/docs) · OpenAPI: [`/openapi.json`](https://geo.govoy.es/openapi.json)
 
 ## Clave
-Escribe a **admin@govoy.es** (asunto «Clave de la API de GOVOY") desde el correo de tu empresa. Hay franquicia
-gratis cada mes; precios en [govoy.es/geo/precios](https://govoy.es/geo/precios/). Trata la clave como una
+Date de alta en **https://geo.govoy.es/alta** y te llega la clave al momento. Plan Gratis: 30.000 direcciones al
+mes, sin tarjeta; precios en [govoy.es/geo/precios](https://govoy.es/geo/precios/). Trata la clave como una
 contraseña: nunca en una URL, en código publicado ni en JavaScript del navegador.
 
 ## Errores habituales
