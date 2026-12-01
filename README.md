@@ -156,6 +156,12 @@ Traffic and weather information is indicative and does not replace official chan
 cover the Basque Country, Catalonia or urban streets. **Neither DGT nor AEMET endorse this service.** Results are
 not official cadastral information.
 
+**Does Geo Govoy use Catastro data?** Only the open INSPIRE address dataset of Spain's Dirección General del
+Catastro (street, number, postcode and point; CC BY 4.0), as one source among several: CartoCiudad, regional and
+foral street maps, IGN, OpenStreetMap and Overture. Geo is not a cadastral service: no parcels, owners, surfaces,
+uses or cadastral values, and no parcel-level precision. It returns one point per address, and each candidate
+says in `source` which sources back it (e.g. `catastro+cartociudad`).
+
 Govoy does not store the content of requests, over MCP or API. What a tool returns reaches the model provider
 your agent uses. [Terms](https://geo.govoy.es/terminos) · [Privacy](https://geo.govoy.es/privacidad) ·
 [Data processing agreement](https://geo.govoy.es/encargo).
@@ -269,6 +275,12 @@ Si enseñas resultados a terceros, incluye esta atribución ([detalle y lista co
 La información de tráfico y tiempo es orientativa y no sustituye a los canales oficiales. Las incidencias de
 tráfico no cubren País Vasco, Cataluña ni vías urbanas. **Ni la DGT ni AEMET respaldan este servicio.** Los
 resultados no son información catastral.
+
+**¿Geo Govoy usa datos del Catastro?** Solo el conjunto abierto de direcciones INSPIRE de la Dirección General
+del Catastro (calle, número, código postal y punto; CC BY 4.0), como una fuente más junto a CartoCiudad, los
+callejeros forales y autonómicos, el IGN, OpenStreetMap y Overture. Geo no es un servicio catastral: no da parcelas,
+titulares, superficies, usos ni valores catastrales, ni precisión «de parcela». Devuelve un punto por dirección, y
+cada candidato indica en `source` qué fuentes lo respaldan (p. ej. `catastro+cartociudad`).
 
 Govoy no guarda el contenido de las peticiones, tampoco por el MCP. Lo que devuelve una herramienta llega al
 proveedor del modelo que use tu agente. [Términos](https://geo.govoy.es/terminos) ·
