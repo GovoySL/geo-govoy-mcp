@@ -34,7 +34,9 @@ Govoy; there is nothing to install or run locally.
 | Transport | Streamable HTTP (remote, stateless) |
 | Authentication | OAuth (claude.ai, Claude app, ChatGPT) or `Authorization: Bearer <key>` (also accepts `X-API-Key: <key>`) |
 | Coverage | Spain only |
-| Customers | Businesses and self-employed with a Spanish tax ID (NIF) |
+| Customers | Businesses and self-employed with a Spanish tax ID (NIF, NIE or CIF), because coverage and billing are Spain only |
+| Limits per request | REST API: up to 1,000 addresses per request (100 on the Free plan) · MCP: up to 50 addresses per call |
+| Key | Self-service at [geo.govoy.es/alta](https://geo.govoy.es/alta), no card required |
 | REST API | `https://geo.govoy.es` · OpenAPI at [`/openapi.json`](https://geo.govoy.es/openapi.json) · [Swagger](https://geo.govoy.es/docs) |
 
 ### Tools
@@ -55,11 +57,13 @@ All 9 tools are read-only. The same key, quotas and unit price apply over MCP an
 
 Places can be given as an address or as `lat`/`lon`; addresses are geocoded first (1 geocoding unit each).
 MCP limits are lower than the API's (50 addresses, 25 places in `travel_times`, 20 routes and 500 stops) so that
-results fit in the model's context. For large volumes, use the [REST API](https://geo.govoy.es).
+results fit in the model's context. The REST API takes up to 1,000 addresses per request (100 on the Free plan). For large volumes, use the [REST API](https://geo.govoy.es).
 
 ### Get a key
 
-Sign up at [geo.govoy.es/alta](https://geo.govoy.es/alta): confirm your email and get your key right away.
+Sign up at [geo.govoy.es/alta](https://geo.govoy.es/alta): confirm your email and get your key right away, by email.
+It is self-service: no need to write to anyone, and no card. You need a Spanish tax ID (NIF, NIE or CIF) because Geo
+only covers and bills in Spain.
 **Free plan: 30,000 addresses a month, no card required** (plus 2,500 matrix transactions, 5,000 routes with DGT
 incidents and 2,500 weather queries). If you run out, the API returns 402 and stops: no charges. Paid plans start at
 29 €/month. See [pricing](https://govoy.es/geo/precios/).
@@ -168,7 +172,8 @@ your agent uses. [Terms](https://geo.govoy.es/terminos) · [Privacy](https://geo
 
 ### Support
 
-admin@govoy.es · GOVOY SOLUTIONS SL, Spain.
+admin@govoy.es (questions and support; keys are self-service at [geo.govoy.es/alta](https://geo.govoy.es/alta)) ·
+GOVOY SOLUTIONS SL, Spain.
 
 ---
 
@@ -190,7 +195,9 @@ aloja Govoy: no hay nada que instalar ni ejecutar en local.
 | Transporte | HTTP streamable (remoto, sin sesión) |
 | Autenticación | OAuth (claude.ai, app de Claude, ChatGPT) o `Authorization: Bearer <clave>` (también `X-API-Key: <clave>`) |
 | Cobertura | Solo España |
-| Clientes | Empresas y autónomos con NIF español |
+| Clientes | Empresas y autónomos con NIF español (NIF, NIE o CIF), porque la cobertura y la facturación son solo de España |
+| Límites por petición | API REST: hasta 1.000 direcciones por petición (100 en el plan Gratis) · MCP: hasta 50 direcciones por llamada |
+| Clave | En autoservicio en [geo.govoy.es/alta](https://geo.govoy.es/alta), sin tarjeta |
 | API REST | `https://geo.govoy.es` · OpenAPI en [`/openapi.json`](https://geo.govoy.es/openapi.json) · [Swagger](https://geo.govoy.es/docs) |
 
 ### Herramientas
@@ -211,12 +218,15 @@ Las 9 son de solo lectura. Misma clave, mismas cuotas y mismo precio por unidad 
 
 Los lugares se indican por dirección o por `lat`/`lon`; las direcciones se geocodifican antes (1 unidad de
 geocodificación cada una). Los topes por MCP son más bajos que los de la API (50 direcciones, 25 lugares en
-`travel_times`, 20 rutas y 500 paradas) para que la respuesta quepa en el contexto del modelo. Para volúmenes
+`travel_times`, 20 rutas y 500 paradas) para que la respuesta quepa en el contexto del modelo. La API REST admite
+hasta 1.000 direcciones por petición (100 en el plan Gratis). Para volúmenes
 grandes, la [API REST](https://geo.govoy.es).
 
 ### Pedir una clave
 
 Date de alta en [geo.govoy.es/alta](https://geo.govoy.es/alta): confirmas el correo y te llega la clave al momento.
+Es autoservicio: no hay que escribir a nadie ni poner tarjeta. Hace falta un NIF español (NIF, NIE o CIF) porque Geo
+solo cubre y factura en España.
 **Plan Gratis: 30.000 direcciones al mes gratis, sin tarjeta** (y 2.500 transacciones de matriz, 5.000 rutas con DGT y
 2.500 consultas de tiempo). Si se acaba, la API responde 402 y se para: sin cargos. Los planes de pago empiezan en
 29 €/mes. Consulta los [precios](https://govoy.es/geo/precios/).
@@ -288,7 +298,8 @@ proveedor del modelo que use tu agente. [Términos](https://geo.govoy.es/termino
 
 ### Soporte
 
-admin@govoy.es · GOVOY SOLUTIONS SL, España.
+admin@govoy.es (dudas y soporte; la clave se saca sola en [geo.govoy.es/alta](https://geo.govoy.es/alta)) ·
+GOVOY SOLUTIONS SL, España.
 
 ---
 
