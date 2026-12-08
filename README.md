@@ -141,6 +141,7 @@ Any MCP client that speaks streamable HTTP, with the `Authorization: Bearer YOUR
 - [Postman workspace](https://www.postman.com/govoyes/workspace/geo-govoy): public collection and environment, fork and add your key.
 - [Status page](https://stats.uptimerobot.com/DbZWFwwWMj): uptime of the REST API and the MCP server.
 - [CHANGELOG](CHANGELOG.md): public changes to tools, endpoints and limits.
+- Guides (Spanish): [DGT traffic incidents as JSON, without parsing DATEX II](https://govoy.es/blog/incidencias-dgt-json-api/?utm_source=github&utm_medium=referral&utm_campaign=readme) and [AEMET weather, warnings and DGT incidents at each stop of a route](https://govoy.es/blog/api-aemet-dgt-ruta/?utm_source=github&utm_medium=referral&utm_campaign=readme).
 
 ### Data, attribution and limitations
 
@@ -269,6 +270,7 @@ cambiando `YOUR_KEY` por tu clave (en VS Code, `servers` y `"type": "http"`).
 - [Workspace de Postman](https://www.postman.com/govoyes/workspace/geo-govoy): colección y entorno públicos; haz un fork y añade tu clave.
 - [Página de estado](https://stats.uptimerobot.com/DbZWFwwWMj): disponibilidad de la API REST y del servidor MCP.
 - [CHANGELOG](CHANGELOG.md): cambios públicos en herramientas, endpoints y límites.
+- Guías: [incidencias de la DGT en JSON, sin parsear DATEX II](https://govoy.es/blog/incidencias-dgt-json-api/?utm_source=github&utm_medium=referral&utm_campaign=readme) y [API que cruza los avisos de AEMET y las incidencias de la DGT con tu ruta](https://govoy.es/blog/api-aemet-dgt-ruta/?utm_source=github&utm_medium=referral&utm_campaign=readme).
 
 ### Datos, atribución y limitaciones
 
